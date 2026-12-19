@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=7.4
+# optional: adds XGBoost to the algorithm comparison automatically
+# xgboost>=2.0

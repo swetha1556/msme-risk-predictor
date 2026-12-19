@@ -1,0 +1,178 @@
+{
+  "best_model": "Logistic Regression",
+  "best_params": {
+    "C": 0.5
+  },
+  "trained_at": "2026-12-19T08:31:45",
+  "sklearn_version": "1.10.0",
+  "fast_mode": false,
+  "data_source": "synthetic (src/generate_data.py)",
+  "n_rows_raw": 6030,
+  "n_rows_clean": 6000,
+  "n_train": 4800,
+  "n_test": 1200,
+  "cleaning_report": {
+    "rows_raw": 6030,
+    "duplicate_rows_removed": 30,
+    "rows_without_valid_target_removed": 0,
+    "impossible_values_set_to_missing": 19,
+    "unknown_categories_set_to_missing": 0,
+    "missing_cells_to_impute": 1952,
+    "rows_clean": 6000
+  },
+  "metrics": {
+    "accuracy": 0.8033333333333333,
+    "precision": 0.7987351347858461,
+    "recall": 0.8090067340067341,
+    "f1": 0.8028935842845429,
+    "precision_weighted": 0.8080494995462605,
+    "recall_weighted": 0.8033333333333333,
+    "f1_weighted": 0.8046875761585504,
+    "roc_auc_ovr": 0.9366461818078733
+  },
+  "per_class": {
+    "Low": {
+      "precision": 0.8897795591182365,
+      "recall": 0.8222222222222222,
+      "f1-score": 0.8546679499518768,
+      "support": 540.0
+    },
+    "Medium": {
+      "precision": 0.6930455635491607,
+      "recall": 0.7297979797979798,
+      "f1-score": 0.7109471094710947,
+      "support": 396.0
+    },
+    "High": {
+      "precision": 0.8133802816901409,
+      "recall": 0.875,
+      "f1-score": 0.843065693430657,
+      "support": 264.0
+    },
+    "accuracy": 0.8033333333333333,
+    "macro avg": {
+      "precision": 0.7987351347858461,
+      "recall": 0.8090067340067341,
+      "f1-score": 0.8028935842845429,
+      "support": 1200.0
+    },
+    "weighted avg": {
+      "precision": 0.8080494995462605,
+      "recall": 0.8033333333333333,
+      "f1-score": 0.8046875761585504,
+      "support": 1200.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      444,
+      95,
+      1
+    ],
+    [
+      55,
+      289,
+      52
+    ],
+    [
+      0,
+      33,
+      231
+    ]
+  ],
+  "labels": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "feature_importance": [
+    {
+      "feature": "net_profit_margin_pct",
+      "importance": 0.0501
+    },
+    {
+      "feature": "debt_to_equity",
+      "importance": 0.04865
+    },
+    {
+      "feature": "current_ratio",
+      "importance": 0.03899
+    },
+    {
+      "feature": "loan_overdue_days",
+      "importance": 0.03017
+    },
+    {
+      "feature": "cash_reserve_months",
+      "importance": 0.02607
+    },
+    {
+      "feature": "receivable_days",
+      "importance": 0.01234
+    },
+    {
+      "feature": "interest_coverage_ratio",
+      "importance": 0.01072
+    },
+    {
+      "feature": "competition_index",
+      "importance": 0.01028
+    },
+    {
+      "feature": "revenue_growth_pct",
+      "importance": 0.01011
+    },
+    {
+      "feature": "demand_trend_index",
+      "importance": 0.00963
+    },
+    {
+      "feature": "supplier_concentration_pct",
+      "importance": 0.0088
+    },
+    {
+      "feature": "input_cost_inflation_pct",
+      "importance": 0.00718
+    },
+    {
+      "feature": "customer_concentration_pct",
+      "importance": 0.00615
+    },
+    {
+      "feature": "inventory_days",
+      "importance": 0.00551
+    },
+    {
+      "feature": "employee_turnover_pct",
+      "importance": 0.00348
+    },
+    {
+      "feature": "region_type",
+      "importance": 0.00269
+    },
+    {
+      "feature": "capacity_utilization_pct",
+      "importance": 0.00154
+    },
+    {
+      "feature": "digital_adoption_score",
+      "importance": 0.00147
+    },
+    {
+      "feature": "num_employees",
+      "importance": 0.0002
+    },
+    {
+      "feature": "annual_revenue_lakh",
+      "importance": -0.00054
+    },
+    {
+      "feature": "years_in_business",
+      "importance": -0.00152
+    },
+    {
+      "feature": "sector",
+      "importance": -0.00255
+    }
+  ]
+}
